@@ -54,12 +54,6 @@ for filename in os.listdir(parent):
         cv2.imshow("image", image)
         cv2.waitKey(0)
 ```
-* 运行batch_py3.py，发现"hyperlpr_py3/Segmentation.py"第113行有错误
-```
-median = (data[size//2]+data[size//2-1])/2
-```
-修改为
-```
-median = (data[size//2]+data[size//2-1])//2
+* 运行batch_py3.py即可 
 ```
 
