@@ -89,7 +89,6 @@ for filename in os.listdir(parent):
 
         cv2.waitKey(0)
 
-```
 * 运行 batch_py3.py
 
 * 若缺乏包，请在"File"-"Setting"-"Project: HyperLpr"-"Project Interpreter"使用上述安装的Anaconda，Python 3.5
