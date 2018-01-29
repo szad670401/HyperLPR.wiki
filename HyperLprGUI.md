@@ -1,4 +1,4 @@
-* 参考[HyperLPR中文车牌识别安装Windows版](https://github.com/zeusees/HyperLPR/wiki/HyperLPR%E4%B8%AD%E6%96%87%E8%BD%A6%E7%89%8C%E8%AF%86%E5%88%AB%E5%AE%89%E8%A3%85(Windows%E7%89%88)安装Python开发环境及导入HyperLpr代码
+* 参考[HyperLPR中文车牌识别安装Windows版](https://github.com/zeusees/HyperLPR/wiki/HyperLPR%E4%B8%AD%E6%96%87%E8%BD%A6%E7%89%8C%E8%AF%86%E5%88%AB%E5%AE%89%E8%A3%85(Windows%E7%89%88))安装Python开发环境及导入HyperLpr代码
 * 使用PyCharm，在HyperLpr目录下新建HyperLprGUI.py，将下述代码复制，然后执行
 * 首先选择车牌所在文件夹，自动将图像导入到表格中，然后自动对第一张图分析
 * 使用鼠标滚轮调整图片显示比例大小
